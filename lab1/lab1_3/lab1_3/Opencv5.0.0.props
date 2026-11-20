@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ImportGroup Label="PropertySheets" />
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <OpenCVRuntimeDll>E:\programs\OpenCV_500\opencv\build\x64\vc16\bin\opencv_world500.dll</OpenCVRuntimeDll>
+    <IncludePath>E:\programs\OpenCV_500\opencv\build\include;E:\programs\OpenCV_500\opencv\build\include\opencv2;$(IncludePath)</IncludePath>
+    <LibraryPath>E:\programs\OpenCV_500\opencv\build\x64\vc16\lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <Link>
+      <AdditionalDependencies>opencv_world500.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup />
+</Project>

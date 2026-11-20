@@ -1,0 +1,16 @@
+# Visual Studio and generated build files
+.vs/
+**/x64/
+**/Win32/
+**/Debug/
+**/Release/
+**/out/
+**/ipch/
+*.user
+*.suo
+*.pdb
+*.ilk
+*.obj
+*.tlog/
+*.VC.db
+*.VC.VC.opendb
